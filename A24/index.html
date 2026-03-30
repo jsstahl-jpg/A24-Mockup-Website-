@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>A24 Residences — Where Story Becomes Space</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">A24</div>
+    <div class="nav-tagline">RESIDENCES</div>
+    <div class="nav-links">
+      <a href="#rooms" class="nav-link">Rooms</a>
+      <a href="#amenities" class="nav-link">Amenities</a>
+      <a href="#studio" class="nav-link">Studio</a>
+      <a href="#store" class="nav-link">Store</a>
+      <a href="#book" class="nav-link nav-cta">Book a Stay</a>
+    </div>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#rooms" class="mobile-link">Rooms</a>
+    <a href="#amenities" class="mobile-link">Amenities</a>
+    <a href="#studio" class="mobile-link">Studio</a>
+    <a href="#store" class="mobile-link">Store</a>
+    <a href="#book" class="mobile-link">Book a Stay</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg" style="background: linear-gradient(to bottom, rgba(6,6,6,0.55) 0%, rgba(6,6,6,0.2) 50%, rgba(6,6,6,0.7) 100%), url('images/hero-banner.jpg') center/cover no-repeat;">
+      <div class="hero-grain"></div>
+      <div class="hero-gradient"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">A New Kind of Hospitality</p>
+      <h1 class="hero-title reveal">
+        <span class="line">Where</span>
+        <span class="line italic">Story</span>
+        <span class="line">Becomes Space</span>
+      </h1>
+      <p class="hero-sub reveal">Sleep inside the films that changed how you see the world.</p>
+      <div class="hero-actions reveal">
+        <a href="#rooms" class="btn-primary">Explore Rooms</a>
+        <a href="#book" class="btn-ghost">Reserve Your Stay</a>
+      </div>
+    </div>
+    <div class="hero-scroll-cue">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-films-ticker">
+      <div class="ticker-track">
+        <span>EVERYTHING EVERYWHERE ALL AT ONCE</span>
+        <span>·</span>
+        <span>HEREDITARY</span>
+        <span>·</span>
+        <span>MIDSOMMAR</span>
+        <span>·</span>
+        <span>EUPHORIA</span>
+        <span>·</span>
+        <span>MOONLIGHT</span>
+        <span>·</span>
+        <span>THE WITCH</span>
+        <span>·</span>
+        <span>UNCUT GEMS</span>
+        <span>·</span>
+        <span>LADY BIRD</span>
+        <span>·</span>
+        <span>ROOM 25</span>
+        <span>·</span>
+        <span>BEEF</span>
+        <span>·</span>
+        <span>EVERYTHING EVERYWHERE ALL AT ONCE</span>
+        <span>·</span>
+        <span>HEREDITARY</span>
+        <span>·</span>
+        <span>MIDSOMMAR</span>
+        <span>·</span>
+        <span>EUPHORIA</span>
+        <span>·</span>
+        <span>MOONLIGHT</span>
+        <span>·</span>
+        <span>THE WITCH</span>
+        <span>·</span>
+        <span>UNCUT GEMS</span>
+        <span>·</span>
+        <span>LADY BIRD</span>
+        <span>·</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section id="philosophy">
+    <div class="philosophy-inner">
+      <div class="philosophy-number">001</div>
+      <div class="philosophy-text">
+        <h2 class="section-title reveal">We don't build hotels.<br><em>We build worlds.</em></h2>
+        <p class="philosophy-body reveal">A24 Residences is a living archive of cinematic imagination. Each room is a chapter. Each corridor a cut. Every stay an act of participation in the stories that define contemporary culture.</p>
+        <p class="philosophy-body reveal">Rotating seasonally. Curated obsessively. Experienced personally.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROOMS -->
+  <section id="rooms">
+    <div class="section-header">
+      <span class="section-label">The Rooms</span>
+      <h2 class="section-title reveal">Sleep Inside the Film</h2>
+      <p class="section-sub reveal">Each suite is a full sensory translation — architecture, scent, sound, and light — of an A24 world.</p>
+    </div>
+
+    <div class="rooms-grid">
+
+      <!-- EUPHORIA SUITE -->
+      <div class="room-card" data-room="euphoria">
+        <div class="room-card-bg euphoria-bg" style="background: linear-gradient(135deg, rgba(26,0,53,0.45), rgba(107,0,255,0.3)), url('images/room-euphoria.jpg') center/cover no-repeat;">
+          <div class="room-card-overlay"></div>
+        </div>
+        <div class="room-card-content">
+          <div class="room-tag">Suite 01</div>
+          <h3 class="room-name">The Euphoria Suite</h3>
+          <p class="room-desc">Iridescent glitter walls. Neon-drenched vanities. A bathroom that feels like a fever dream. Inspired by Sam Levinson's vision of teenage incandescence and sorrow.</p>
+          <div class="room-details">
+            <span>From $480 / night</span>
+            <span>·</span>
+            <span>King · 620 sq ft</span>
+          </div>
+          <div class="room-amenities-tags">
+            <span>Glitter Wet Bar</span>
+            <span>UV Lighting</span>
+            <span>Vinyl Booth</span>
+          </div>
+          <a href="#book" class="room-cta">Book This Room</a>
+        </div>
+        <div class="room-number">01</div>
+      </div>
+
+      <!-- EEAAO SUITE -->
+      <div class="room-card room-card--wide" data-room="eeaao">
+        <div class="room-card-bg eeaao-bg" style="background: linear-gradient(135deg, rgba(255,107,53,0.3), rgba(30,30,46,0.55)), url('images/room-multiverse.jpg') center/cover no-repeat;">
+          <div class="room-card-overlay"></div>
+        </div>
+        <div class="room-card-content">
+          <div class="room-tag">Suite 02</div>
+          <h3 class="room-name">The Multiverse</h3>
+          <p class="room-desc">A room that changes. Rotating panels shift between a New York laundromat, a high-rise office, a surrealist void. Based on Everything Everywhere All at Once.</p>
+          <div class="room-details">
+            <span>From $720 / night</span>
+            <span>·</span>
+            <span>King · 890 sq ft</span>
+          </div>
+          <div class="room-amenities-tags">
+            <span>Rotating Murals</span>
+            <span>Googly Eye Décor</span>
+            <span>Hot Dog Fingers Menu</span>
+          </div>
+          <a href="#book" class="room-cta">Book This Room</a>
+        </div>
+        <div class="room-number">02</div>
+      </div>
+
+      <!-- MIDSOMMAR SUITE -->
+      <div class="room-card" data-room="midsommar">
+        <div class="room-card-bg midsommar-bg" style="background: linear-gradient(160deg, rgba(232,245,163,0.2), rgba(255,224,130,0.35)), url('images/room-midsommar.jpg') center/cover no-repeat;">
+          <div class="room-card-overlay"></div>
+        </div>
+        <div class="room-card-content">
+          <div class="room-tag">Suite 03</div>
+          <h3 class="room-name">The Midsommar Bower</h3>
+          <p class="room-desc">Floral canopies. Perpetual golden light. White linen and wildflower arrangements that blur joy with dread. Ari Aster's sun-drenched nightmare, made habitable.</p>
+          <div class="room-details">
+            <span>From $560 / night</span>
+            <span>·</span>
+            <span>King · 740 sq ft</span>
+          </div>
+          <div class="room-amenities-tags">
+            <span>Flower Crown Service</span>
+            <span>Herbal Elixir Bar</span>
+            <span>Runic Journaling Kit</span>
+          </div>
+          <a href="#book" class="room-cta">Book This Room</a>
+        </div>
+        <div class="room-number">03</div>
+      </div>
+
+      <!-- MOONLIGHT SUITE -->
+      <div class="room-card" data-room="moonlight">
+        <div class="room-card-bg moonlight-bg" style="background: linear-gradient(160deg, rgba(13,27,42,0.5), rgba(95,168,211,0.2)), url('images/room-moonlight.jpg') center/cover no-repeat;">
+          <div class="room-card-overlay"></div>
+        </div>
+        <div class="room-card-content">
+          <div class="room-tag">Suite 04</div>
+          <h3 class="room-name">The Moonlight Suite</h3>
+          <p class="room-desc">Deep indigo. Ocean shimmer. A room of quiet tenderness, built around Barry Jenkins' three-act meditation on identity, love, and becoming.</p>
+          <div class="room-details">
+            <span>From $510 / night</span>
+            <span>·</span>
+            <span>King · 680 sq ft</span>
+          </div>
+          <div class="room-amenities-tags">
+            <span>Tidal Sound Bath</span>
+            <span>Poetry Card Collection</span>
+            <span>Reef-view Soaking Tub</span>
+          </div>
+          <a href="#book" class="room-cta">Book This Room</a>
+        </div>
+        <div class="room-number">04</div>
+      </div>
+
+      <!-- UNCUT GEMS -->
+      <div class="room-card room-card--tall" data-room="uncutgems">
+        <div class="room-card-bg gems-bg" style="background: radial-gradient(ellipse at 50% 50%, rgba(74,0,128,0.4), rgba(255,64,129,0.25)), url('images/room-gem.jpg') center/cover no-repeat;">
+          <div class="room-card-overlay"></div>
+        </div>
+        <div class="room-card-content">
+          <div class="room-tag">Suite 05</div>
+          <h3 class="room-name">The Gem</h3>
+          <p class="room-desc">47th Street chaos distilled into luxury. Jewel-toned everything. A room that pulses like a Safdie Brothers scene — frenetic, gorgeous, alive.</p>
+          <div class="room-details">
+            <span>From $620 / night</span>
+            <span>·</span>
+            <span>Double · 580 sq ft</span>
+          </div>
+          <div class="room-amenities-tags">
+            <span>Blacklight Opal Display</span>
+            <span>Sports Book Console</span>
+            <span>NYC Bodega Minibar</span>
+          </div>
+          <a href="#book" class="room-cta">Book This Room</a>
+        </div>
+        <div class="room-number">05</div>
+      </div>
+
+      <!-- HEREDITARY SUITE -->
+      <div class="room-card" data-room="hereditary">
+        <div class="room-card-bg hereditary-bg" style="background: linear-gradient(135deg, rgba(10,10,10,0.6), rgba(61,43,31,0.45)), url('images/room-hereditary.jpg') center/cover no-repeat;">
+          <div class="room-card-overlay"></div>
+        </div>
+        <div class="room-card-content">
+          <div class="room-tag">Suite 06 · Brave Souls Only</div>
+          <h3 class="room-name">The Graham House</h3>
+          <p class="room-desc">Miniature dioramas in every corner. Attic-beamed ceilings. Birchwood and shadow. A homage to the terrifying intimacy of Ari Aster's Hereditary.</p>
+          <div class="room-details">
+            <span>From $490 / night</span>
+            <span>·</span>
+            <span>Queen · 610 sq ft</span>
+          </div>
+          <div class="room-amenities-tags">
+            <span>Miniature Workshop</span>
+            <span>Séance Table</span>
+            <span>Occult Library</span>
+          </div>
+          <a href="#book" class="room-cta">Book This Room</a>
+        </div>
+        <div class="room-number">06</div>
+      </div>
+
+    </div>
+
+    <div class="rooms-footer reveal">
+      <p>Rooms rotate quarterly. <a href="#studio">Join the creative retreat</a> to stay in an unreleased world.</p>
+    </div>
+  </section>
+
+  <!-- AMENITIES -->
+  <section id="amenities">
+    <div class="section-header">
+      <span class="section-label">The Amenities</span>
+      <h2 class="section-title reveal">Every Detail, Directed</h2>
+    </div>
+
+    <div class="amenities-tabs">
+      <button class="amenity-tab active" data-tab="dining">Dining</button>
+      <button class="amenity-tab" data-tab="spa">Spa</button>
+      <button class="amenity-tab" data-tab="gym">Movement</button>
+      <button class="amenity-tab" data-tab="social">Social Spaces</button>
+    </div>
+
+    <div class="amenity-panels">
+
+      <!-- DINING -->
+      <div class="amenity-panel active" id="tab-dining">
+        <div class="amenity-panel-inner">
+          <div class="amenity-feature">
+            <div class="amenity-img dining-img" style="background: url('images/amenity-dining.jpg') center/cover no-repeat;"></div>
+            <div class="amenity-info">
+              <h3>The Commissary</h3>
+              <p class="amenity-subtitle">A24's flagship restaurant</p>
+              <p>A rotating tasting menu inspired by the emotional landscapes of our films. The Moonlight dinner is a seven-course ocean meditation. The EEAAO brunch is glorious, chaotic, and doesn't take reservations on purpose.</p>
+              <ul class="amenity-list">
+                <li>Film-inspired seasonal menus</li>
+                <li>Chef residency programme — visiting chefs from film locations</li>
+                <li>The Laundromat Café: 24-hr diner from Evelyn's world</li>
+                <li>Midsommar Meadow: outdoor floral brunch experience</li>
+              </ul>
+            </div>
+          </div>
+          <div class="amenity-sub-grid">
+            <div class="amenity-sub-card">
+              <div class="sub-icon">🫧</div>
+              <h4>The Bodega Bar</h4>
+              <p>Natural wines, craft spirits, and snacks inspired by the Safdie Brothers' New York.</p>
+            </div>
+            <div class="amenity-sub-card">
+              <div class="sub-icon">🍵</div>
+              <h4>The Witch's Hearth</h4>
+              <p>A dark, candle-lit tea ceremony room offering herbal blends sourced from New England farms.</p>
+            </div>
+            <div class="amenity-sub-card">
+              <div class="sub-icon">🍜</div>
+              <h4>Lady Bird's Kitchen</h4>
+              <p>Sacramento farm-to-table, inspired by Greta Gerwig's coming-of-age love letter to California.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SPA -->
+      <div class="amenity-panel" id="tab-spa">
+        <div class="amenity-panel-inner">
+          <div class="amenity-feature">
+            <div class="amenity-img spa-img" style="background: url('images/amenity-spa.jpg') center/cover no-repeat;"></div>
+            <div class="amenity-info">
+              <h3>The VOID Spa</h3>
+              <p class="amenity-subtitle">Sensory dissolution & recovery</p>
+              <p>Inspired by the silent spaces between story and self. The VOID Spa is a full sensory reset. Float tanks, chromotherapy, deep tissue rituals designed around film-specific mood states.</p>
+              <ul class="amenity-list">
+                <li>Float Pods: score-accompanied (Jonny Greenwood, Arca, Disasterpeace)</li>
+                <li>The Glitter Exfoliation Ritual — Euphoria-inspired</li>
+                <li>The Midsommar Bloom Massage: floral oils, warm stones, outdoor bower setting</li>
+                <li>The Midnight Deep Tissue: moonlit rooftop suite</li>
+              </ul>
+            </div>
+          </div>
+          <div class="amenity-sub-grid">
+            <div class="amenity-sub-card">
+              <div class="sub-icon">🌸</div>
+              <h4>Chromotherapy Suites</h4>
+              <p>Color and light therapy rooms coded to each film's emotional palette.</p>
+            </div>
+            <div class="amenity-sub-card">
+              <div class="sub-icon">💧</div>
+              <h4>Score Flotation</h4>
+              <p>Isolation float tanks paired with original A24 film scores for total surrender.</p>
+            </div>
+            <div class="amenity-sub-card">
+              <div class="sub-icon">🪞</div>
+              <h4>Mirror Room</h4>
+              <p>A meditation and breathwork room inspired by the reflective aesthetics of Hereditary and The Witch.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- GYM -->
+      <div class="amenity-panel" id="tab-gym">
+        <div class="amenity-panel-inner">
+          <div class="amenity-feature">
+            <div class="amenity-img gym-img" style="background: url('images/amenity-gym.jpg') center/cover no-repeat;"></div>
+            <div class="amenity-info">
+              <h3>Movement Studio</h3>
+              <p class="amenity-subtitle">Body as character arc</p>
+              <p>We don't believe in generic gyms. The A24 Movement Studio is a full-spectrum physical practice space. Brutalist concrete meets film projections. Every class has a story.</p>
+              <ul class="amenity-list">
+                <li>Uncut Gems Boxing: cardio boxing class set to a Safdies-curated playlist</li>
+                <li>The Dani Flow: a Midsommar-inspired yoga and floral movement class</li>
+                <li>Moonlight Swim: open ocean swim sessions with guided coastal meditations</li>
+                <li>24-hr fitness floor with projection walls playing A24 films</li>
+              </ul>
+            </div>
+          </div>
+          <div class="amenity-sub-grid">
+            <div class="amenity-sub-card">
+              <div class="sub-icon">🥊</div>
+              <h4>Safdie Boxing</h4>
+              <p>High-intensity, soundtrack-driven boxing sessions channeling New York raw energy.</p>
+            </div>
+            <div class="amenity-sub-card">
+              <div class="sub-icon">🌊</div>
+              <h4>Tidal Lap Pool</h4>
+              <p>Saltwater pool with underwater film projections and ambient score immersion.</p>
+            </div>
+            <div class="amenity-sub-card">
+              <div class="sub-icon">🧘</div>
+              <h4>The Dani Flow</h4>
+              <p>Botanical yoga at sunrise in our outdoor floral bower. White linen. Wildflowers. Morning light.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SOCIAL -->
+      <div class="amenity-panel" id="tab-social">
+        <div class="amenity-panel-inner">
+          <div class="amenity-feature">
+            <div class="amenity-img social-img" style="background: url('images/amenity-social.jpg') center/cover no-repeat;"></div>
+            <div class="amenity-info">
+              <h3>Common Worlds</h3>
+              <p class="amenity-subtitle">Spaces for encounter</p>
+              <p>A hotel full of filmmakers, writers, and artists needs rooms that generate conversation. Our social spaces are designed for unexpected collaboration.</p>
+              <ul class="amenity-list">
+                <li>The Screening Lounge: nightly A24 double features, communal seating</li>
+                <li>The Archive Room: film memorabilia, scripts, and annotated call sheets</li>
+                <li>The Pitch Room: whiteboard lounge for writers and creators in residence</li>
+                <li>The Garden of Forking Paths: rooftop bar with panoramic views</li>
+              </ul>
+            </div>
+          </div>
+          <div class="amenity-sub-grid">
+            <div class="amenity-sub-card">
+              <div class="sub-icon">🎬</div>
+              <h4>Screening Lounge</h4>
+              <p>A 40-seat private cinema showing A24 classics and world premieres for guests.</p>
+            </div>
+            <div class="amenity-sub-card">
+              <div class="sub-icon">📜</div>
+              <h4>Script Archive</h4>
+              <p>Original annotated screenplays, storyboards, and production art in a reading library.</p>
+            </div>
+            <div class="amenity-sub-card">
+              <div class="sub-icon">🌿</div>
+              <h4>Rooftop Garden Bar</h4>
+              <p>Golden hour cocktails above the city. Styled after the film set of your choosing.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- RETREATS -->
+  <section id="retreats">
+    <div class="retreats-inner">
+      <div class="retreats-img-wrap">
+        <img src="images/retreat-scene.jpg" alt="A24 Creative Retreat" class="retreats-photo" />
+      </div>
+      <div class="retreats-text">
+        <span class="section-label">Retreats & Residencies</span>
+        <h2 class="section-title reveal">A Weekend Inside <em>a World</em></h2>
+        <p class="reveal">Curated weekend retreats for filmmakers, writers, and cultural obsessives. Structured programming, unstructured time, and a hotel that holds you like a good film.</p>
+        <div class="retreat-cards">
+          <div class="retreat-card reveal">
+            <div class="retreat-icon">✍️</div>
+            <h4>The Writers Room</h4>
+            <p>3-day screenwriting intensive. Structured feedback sessions, solo writing hours, and an evening script table read.</p>
+            <span class="retreat-price">$1,200 / person</span>
+          </div>
+          <div class="retreat-card reveal">
+            <div class="retreat-icon">🎞️</div>
+            <h4>The Director's Eye</h4>
+            <p>Weekend cinematography and direction workshop led by A24 alumni. Film on location in our themed spaces.</p>
+            <span class="retreat-price">$1,800 / person</span>
+          </div>
+          <div class="retreat-card reveal">
+            <div class="retreat-icon">🎭</div>
+            <h4>The Creative Plunge</h4>
+            <p>For curious non-filmmakers. A weekend of worldbuilding, mood-boarding, and visual storytelling for any creative discipline.</p>
+            <span class="retreat-price">$900 / person</span>
+          </div>
+        </div>
+      </div><!-- end retreats-text -->
+    </div><!-- end retreats-inner -->
+  </section>
+
+  <!-- STUDIO / EDUCATION -->
+  <section id="studio">
+    <div class="section-header">
+      <span class="section-label">A24 Creative Studio</span>
+      <h2 class="section-title reveal">The Next Frame Starts Here</h2>
+      <p class="section-sub reveal">A24 is already a production company. Now we help build the filmmakers who will define the next generation.</p>
+    </div>
+
+    <div class="studio-grid">
+
+      <div class="studio-feature reveal">
+        <div class="studio-feature-img studio-img-1" style="background: linear-gradient(135deg, rgba(13,13,13,0.4), rgba(74,26,107,0.3)), url('images/studio-masterclass.jpg') center/cover no-repeat;"></div>
+        <div class="studio-feature-text">
+          <h3>Masterclasses with the Makers</h3>
+          <p>Intimate sessions with A24 directors, showrunners, editors, and composers. Not panels — conversations. Limited to 20 attendees. Ask the real questions.</p>
+          <div class="studio-upcoming">
+            <div class="upcoming-session">
+              <span class="session-type">Direction</span>
+              <span class="session-name">The Visual Language of Grief — with an A24 Director</span>
+              <span class="session-date">April 12, 2025</span>
+            </div>
+            <div class="upcoming-session">
+              <span class="session-type">Score</span>
+              <span class="session-name">Composing Dread: Sonic Worldbuilding for Horror</span>
+              <span class="session-date">April 26, 2025</span>
+            </div>
+            <div class="upcoming-session">
+              <span class="session-type">Writing</span>
+              <span class="session-name">The Anti-Formula: How A24 Scripts Break Structure</span>
+              <span class="session-date">May 10, 2025</span>
+            </div>
+          </div>
+          <a href="#" class="btn-primary">See All Sessions</a>
+        </div>
+      </div>
+
+      <div class="studio-programs">
+
+        <div class="program-card reveal">
+          <div class="program-num">01</div>
+          <h4>The A24 Fellowship</h4>
+          <p>A year-long residency for emerging filmmakers. Access to our production resources, mentorship from A24 creatives, and a path to your first feature short.</p>
+          <a href="#" class="program-link">Apply →</a>
+        </div>
+
+        <div class="program-card reveal">
+          <div class="program-num">02</div>
+          <h4>Weekend Workshops</h4>
+          <p>Intensive single-topic workshops. Script doctoring, visual development, sound design, pitching. Open to all skill levels.</p>
+          <a href="#" class="program-link">Browse Workshops →</a>
+        </div>
+
+        <div class="program-card reveal">
+          <div class="program-num">03</div>
+          <h4>The Archive Access</h4>
+          <p>Guests can request access to annotated scripts, production design documents, storyboard archives, and behind-the-scenes footage from A24 productions.</p>
+          <a href="#" class="program-link">Request Access →</a>
+        </div>
+
+        <div class="program-card reveal">
+          <div class="program-num">04</div>
+          <h4>Pitch to A24</h4>
+          <p>Quarterly open pitch sessions. A24 development executives hear from retreat guests and fellowship participants. The pipeline, cracked open.</p>
+          <a href="#" class="program-link">Learn More →</a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="studio-ethos reveal">
+      <blockquote>
+        "We believe in directors as auteurs. The A24 Creative Studio exists to grow more of them — and to bring the audience inside how it's done."
+      </blockquote>
+    </div>
+
+  </section>
+
+  <!-- STORE -->
+  <section id="store">
+    <div class="section-header">
+      <span class="section-label">The A24 Store</span>
+      <h2 class="section-title reveal">Take the World With You</h2>
+      <p class="section-sub reveal">Film-grade merchandise designed with the same obsession as production design.</p>
+    </div>
+
+    <div class="store-categories">
+      <button class="store-cat active" data-cat="all">All</button>
+      <button class="store-cat" data-cat="apparel">Apparel</button>
+      <button class="store-cat" data-cat="objects">Objects</button>
+      <button class="store-cat" data-cat="print">Print</button>
+      <button class="store-cat" data-cat="archive">Archive Editions</button>
+    </div>
+
+    <div class="store-grid" id="storeGrid">
+
+      <div class="store-item" data-cat="apparel">
+        <div class="store-item-img" style="background: url('images/merch-hoodie.jpg') center/cover no-repeat;">
+          <div class="store-item-overlay">
+            <span class="store-badge">Euphoria</span>
+          </div>
+        </div>
+        <div class="store-item-info">
+          <h4>Rue's Hoodie</h4>
+          <p>Heavyweight fleece. Vintage oversize. The exact grey of oblivion.</p>
+          <div class="store-item-footer">
+            <span class="store-price">$128</span>
+            <button class="store-add">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="store-item" data-cat="objects">
+        <div class="store-item-img" style="background: url('images/merch-googly.jpg') center/cover no-repeat;">
+          <div class="store-item-overlay">
+            <span class="store-badge">EEAAO</span>
+          </div>
+        </div>
+        <div class="store-item-info">
+          <h4>Googly Eye Paperweight Set</h4>
+          <p>Cast resin. Oversized. Exactly as absurd as it sounds. Exactly as meaningful.</p>
+          <div class="store-item-footer">
+            <span class="store-price">$64</span>
+            <button class="store-add">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="store-item" data-cat="print">
+        <div class="store-item-img" style="background: url('images/merch-print.jpg') center/cover no-repeat;">
+          <div class="store-item-overlay">
+            <span class="store-badge">Moonlight</span>
+          </div>
+        </div>
+        <div class="store-item-info">
+          <h4>Moonlight Triptych Print</h4>
+          <p>Fine art giclée. Three acts, three frames. Signed by the cinematographer.</p>
+          <div class="store-item-footer">
+            <span class="store-price">$340</span>
+            <button class="store-add">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="store-item" data-cat="archive">
+        <div class="store-item-img" style="background: url('images/merch-candle.jpg') center/cover no-repeat;">
+          <div class="store-item-overlay">
+            <span class="store-badge">The Witch</span>
+          </div>
+        </div>
+        <div class="store-item-info">
+          <h4>Black Phillip Candle</h4>
+          <p>Hand-poured black beeswax. Notes of dark wood, pine resin, and something older.</p>
+          <div class="store-item-footer">
+            <span class="store-price">$48</span>
+            <button class="store-add">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="store-item" data-cat="apparel">
+        <div class="store-item-img" style="background: url('images/merch-crown.jpg') center/cover no-repeat;">
+          <div class="store-item-overlay">
+            <span class="store-badge">Midsommar</span>
+          </div>
+        </div>
+        <div class="store-item-info">
+          <h4>Hårga Flower Crown</h4>
+          <p>Handmade dried botanicals. Wear it. Hang it. Let it haunt you.</p>
+          <div class="store-item-footer">
+            <span class="store-price">$88</span>
+            <button class="store-add">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="store-item" data-cat="archive">
+        <div class="store-item-img" style="background: url('images/merch-scripts.jpg') center/cover no-repeat;">
+          <div class="store-item-overlay">
+            <span class="store-badge">Archive</span>
+          </div>
+        </div>
+        <div class="store-item-info">
+          <h4>Annotated Script Bundle</h4>
+          <p>Facsimile reprints of original shooting scripts with director and writer annotations. Clamshell box set.</p>
+          <div class="store-item-footer">
+            <span class="store-price">$220</span>
+            <button class="store-add">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="store-item" data-cat="objects">
+        <div class="store-item-img" style="background: url('images/merch-miniature.jpg') center/cover no-repeat;">
+          <div class="store-item-overlay">
+            <span class="store-badge">Hereditary</span>
+          </div>
+        </div>
+        <div class="store-item-info">
+          <h4>Graham Miniature House</h4>
+          <p>Hand-built diorama replica. Each one unique. Ships in a velvet-lined coffin box.</p>
+          <div class="store-item-footer">
+            <span class="store-price">$480</span>
+            <button class="store-add">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="store-item" data-cat="print">
+        <div class="store-item-img" style="background: url('images/merch-poster.jpg') center/cover no-repeat;">
+          <div class="store-item-overlay">
+            <span class="store-badge">Uncut Gems</span>
+          </div>
+        </div>
+        <div class="store-item-info">
+          <h4>"I'm Gonna Win" Poster</h4>
+          <p>Risograph print in four colors. A reminder to be delusionally optimistic about everything.</p>
+          <div class="store-item-footer">
+            <span class="store-price">$72</span>
+            <button class="store-add">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="store-cart-toast" id="cartToast">
+      <span class="toast-icon">🛍️</span>
+      <span class="toast-msg">Added to your bag</span>
+    </div>
+
+  </section>
+
+  <!-- BOOKING -->
+  <section id="book">
+    <div class="book-inner">
+      <div class="book-text">
+        <span class="section-label">Reserve</span>
+        <h2 class="section-title reveal">Begin Your Stay</h2>
+        <p class="reveal">Every room is limited. Every stay is different. The film changes — you don't have to.</p>
+      </div>
+      <div class="book-form reveal">
+        <div class="form-group">
+          <label>Choose Your World</label>
+          <select class="form-select">
+            <option value="">Select a Suite</option>
+            <option>01 — The Euphoria Suite</option>
+            <option>02 — The Multiverse (EEAAO)</option>
+            <option>03 — The Midsommar Bower</option>
+            <option>04 — The Moonlight Suite</option>
+            <option>05 — The Gem (Uncut Gems)</option>
+            <option>06 — The Graham House (Hereditary)</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Check In</label>
+            <input type="date" class="form-input" />
+          </div>
+          <div class="form-group">
+            <label>Check Out</label>
+            <input type="date" class="form-input" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Guests</label>
+          <select class="form-select">
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Add-Ons</label>
+          <div class="form-checkboxes">
+            <label class="form-check"><input type="checkbox"/> Masterclass Access</label>
+            <label class="form-check"><input type="checkbox"/> Spa Package</label>
+            <label class="form-check"><input type="checkbox"/> Creative Retreat</label>
+            <label class="form-check"><input type="checkbox"/> Archive Tour</label>
+          </div>
+        </div>
+        <button class="btn-primary btn-full" id="bookBtn">Check Availability</button>
+        <div class="book-note">Confirmation within 24 hours. Free cancellation up to 7 days prior.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <div class="footer-a24">A24</div>
+        <div class="footer-residences">RESIDENCES</div>
+        <p>Where Story Becomes Space</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h5>Stay</h5>
+          <a href="#rooms">The Rooms</a>
+          <a href="#amenities">Amenities</a>
+          <a href="#retreats">Retreats</a>
+          <a href="#book">Book a Stay</a>
+        </div>
+        <div class="footer-col">
+          <h5>Learn</h5>
+          <a href="#studio">Creative Studio</a>
+          <a href="#studio">Masterclasses</a>
+          <a href="#studio">The Fellowship</a>
+          <a href="#studio">Archive Access</a>
+        </div>
+        <div class="footer-col">
+          <h5>Shop</h5>
+          <a href="#store">Apparel</a>
+          <a href="#store">Objects</a>
+          <a href="#store">Prints</a>
+          <a href="#store">Archive Editions</a>
+        </div>
+        <div class="footer-col">
+          <h5>A24</h5>
+          <a href="#">Films</a>
+          <a href="#">Television</a>
+          <a href="#">About</a>
+          <a href="#">Press</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 A24 Residences. A conceptual reimagining.</p>
+      <p>Privacy · Terms · Accessibility</p>
+    </div>
+  </footer>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal-overlay" id="bookModal">
+    <div class="modal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-icon">🎬</div>
+      <h3>Availability Request Sent</h3>
+      <p>We're checking your dates inside the multiverse. You'll hear from us within 24 hours.</p>
+      <button class="btn-primary" id="modalOk">Perfect.</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
